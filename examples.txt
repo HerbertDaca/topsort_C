@@ -1,0 +1,7 @@
+# Acyclic example with six vertices
+0 1
+1 3
+4 2
+2 3
+2 5
+4 5

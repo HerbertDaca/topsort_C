@@ -1,0 +1,14 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "compiler": "cc (Debian 14.2.0-19) 14.2.0",
+  "flags": "-std=c11 -O2 -Wall -Wextra -Wpedantic -Werror",
+  "graph_families": {
+    "chain": "i -> i+1",
+    "fanout": "i -> i+1, i+2, i+7 when within range"
+  },
+  "clock": "CLOCK_MONOTONIC",
+  "warmups_per_configuration": 1,
+  "measured_runs_per_configuration": 9,
+  "measured": "graph_toposort including scratch allocations and indegree copy, excluding graph generation, validation and output deallocation"
+}

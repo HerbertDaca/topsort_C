@@ -1,0 +1,40 @@
+ASAN_OPTIONS="detect_leaks=0:halt_on_error=1" UBSAN_OPTIONS=halt_on_error=1 ./build/test_sanitize
+PASS: empty
+PASS: isolates
+PASS: chain
+PASS: diamond
+PASS: disconnected
+PASS: duplicate_edges
+PASS: self_loop
+PASS: directed_cycle
+PASS: disconnected_cycle
+PASS: repeat_nonmutating
+PASS: invalid_endpoints
+PASS: invalid_order
+PASS: invalid_api
+PASS: allocation_overflow
+PASS: growth
+PASS: randomized_dags
+16 C regression tests passed (including 100 generated DAGs).
+ASAN_OPTIONS="detect_leaks=0:halt_on_error=1" UBSAN_OPTIONS=halt_on_error=1 python3 tests/test_cli.py ./build/topsort_sanitize
+test_comments_and_no_final_newline (__main__.TestCLI.test_comments_and_no_final_newline) ... ok
+test_graph (__main__.TestCLI.test_graph) ... ok
+test_huge_integer (__main__.TestCLI.test_huge_integer) ... ok
+test_incomplete (__main__.TestCLI.test_incomplete) ... ok
+test_invalid_vertex_count (__main__.TestCLI.test_invalid_vertex_count) ... ok
+test_long_line (__main__.TestCLI.test_long_line) ... ok
+test_missing_file (__main__.TestCLI.test_missing_file) ... ok
+test_negative (__main__.TestCLI.test_negative) ... ok
+test_no_separator (__main__.TestCLI.test_no_separator) ... ok
+test_nonnumeric (__main__.TestCLI.test_nonnumeric) ... ok
+test_nul (__main__.TestCLI.test_nul) ... ok
+test_original_cycle (__main__.TestCLI.test_original_cycle) ... ok
+test_out_of_range (__main__.TestCLI.test_out_of_range) ... ok
+test_trailing_tokens (__main__.TestCLI.test_trailing_tokens) ... ok
+test_usage (__main__.TestCLI.test_usage) ... ok
+test_zero_vertices (__main__.TestCLI.test_zero_vertices) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.105s
+
+OK
