@@ -1,5 +1,8 @@
 # Topological Sort in C — Kahn's Algorithm
-
+![Tests](https://github.com/HerbertDaca/topsort_C/actions/workflows/tests.yml/badge.svg)
+![C](https://img.shields.io/badge/C-C11-blue)
+![Complexity](https://img.shields.io/badge/Complexity-O(V%2BE)-brightgreen)
+![Benchmark](https://img.shields.io/badge/Benchmark-1M_vertices-blue)
 An implementation of Kahn's topological sorting algorithm for directed graphs, with dynamic adjacency lists, linear-time traversal, defensive input parsing, regression tests and an empirical scalability benchmark.
 
 ![Scalability benchmark](results/scalability.png)
