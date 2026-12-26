@@ -1,0 +1,30 @@
+name: C regression tests
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and test
+        run: make test CC=gcc
+
+      - name: AddressSanitizer and UndefinedBehaviorSanitizer
+        run: make sanitize CC=gcc
+
+      - name: Reproduce benchmark
+        run: make benchmark CC=gcc
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scalability-benchmark
+          path: |
+            results/benchmark_runs.csv
+            results/benchmark_summary.csv
+            results/manifest.json
